@@ -1,0 +1,251 @@
+/* =========================
+   BASE
+========================= */
+.dark-mode {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.dark-mode .container-fluid {
+  max-width: 1200px;
+}
+
+/* =========================
+   TITULOS
+========================= */
+.dark-mode h3 {
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.dark-mode .text-primary {
+  color: #818cf8 !important;
+}
+
+/* =========================
+   CARDS
+========================= */
+.dark-mode .card {
+  background: linear-gradient(145deg, #0f172a, #111827);
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* HEADER DOS CARDS */
+.dark-mode .card-header {
+  background: #020617;
+  border-bottom: 1px solid #1f2937;
+  color: #64748b; /* cinza escuro elegante */
+  font-weight: 600;
+}
+
+/* =========================
+   FORMULÁRIOS
+========================= */
+.dark-mode .form-label {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.dark-mode .form-control {
+  background-color: #020617;
+  border: 1px solid #1f2937;
+  color: #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  transition: all 0.2s ease;
+}
+
+.dark-mode .form-control::placeholder {
+  color: #64748b;
+}
+
+.dark-mode .form-control:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 1px #6366f1;
+  background-color: #020617;
+  color: #fff;
+}
+
+/* =========================
+   RADIO
+========================= */
+.dark-mode .form-check-input {
+  background-color: #020617;
+  border: 1px solid #334155;
+}
+
+.dark-mode .form-check-input:checked {
+  background-color: #6366f1;
+  border-color: #6366f1;
+}
+
+.dark-mode .form-check-label {
+  color: #cbd5f5;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+.dark-mode .btn-success {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 8px 16px;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4);
+  transition: all 0.2s ease;
+}
+
+.dark-mode .btn-success:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.dark-mode .btn-outline-primary {
+  color: #818cf8;
+  border-color: #3730a3;
+  border-radius: 8px;
+}
+
+.dark-mode .btn-outline-primary:hover {
+  background-color: #3730a3;
+  color: #fff;
+}
+
+.dark-mode .btn-outline-danger {
+  color: #f87171;
+  border-color: #7f1d1d;
+  border-radius: 8px;
+}
+
+.dark-mode .btn-outline-danger:hover {
+  background-color: #7f1d1d;
+  color: #fff;
+}
+
+/* =========================
+   TABELA (FORÇADA DARK)
+========================= */
+
+/* BASE */
+.dark-mode table {
+  background-color: #111827 !important;
+  color: #f1f5f9 !important;
+}
+
+/* HEADER */
+.dark-mode table thead {
+  background-color: #020617 !important;
+}
+
+.dark-mode table thead th {
+  background-color: #020617 !important;
+  color: #94a3b8 !important;
+  border-bottom: 1px solid #1f2937 !important;
+}
+
+/* LINHAS */
+.dark-mode table tbody tr {
+  background-color: #111827 !important;
+}
+
+/* TEXTO DAS CÉLULAS */
+.dark-mode table td {
+  color: #f1f5f9 !important;
+  border-top: 1px solid #1f2937 !important;
+}
+
+/* STRIPED */
+.dark-mode .table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #0f172a !important;
+}
+
+/* HOVER */
+.dark-mode .table-hover tbody tr:hover {
+  background-color: #1e293b !important;
+}
+
+/* REMOVE FUNDO BRANCO DO BOOTSTRAP */
+.dark-mode .table > :not(caption) > * > * {
+  background-color: transparent !important;
+}
+
+/* =========================
+   BADGES
+========================= */
+.dark-mode .badge {
+  background: rgba(99, 102, 241, 0.15);
+  color: #a5b4fc;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+/* =========================
+   TEXTO SECUNDÁRIO
+========================= */
+.dark-mode .text-muted,
+.dark-mode small {
+  color: #94a3b8 !important;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+.dark-mode ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dark-mode ::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 10px;
+}
+
+.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* =========================
+   TRANSIÇÕES
+========================= */
+.dark-mode * {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+::ng-deep .ngx-pagination {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  gap: 6px;
+}
+
+::ng-deep .ngx-pagination li {
+  list-style: none;
+}
+
+::ng-deep .ngx-pagination a,
+::ng-deep .ngx-pagination button {
+  background-color: #020617;
+  color: #94a3b8;
+  border: 1px solid #1f2937;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+::ng-deep .ngx-pagination .current {
+  background-color: #6366f1;
+  color: white;
+  border-color: #6366f1;
+}
+
+::ng-deep .ngx-pagination a:hover {
+  background-color: #1e293b;
+}
